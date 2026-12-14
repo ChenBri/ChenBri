@@ -1,7 +1,7 @@
 <a href="https://github.com/ChenBri">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
-    <img alt="Chen Brilling: Full-Stack Team Lead at Surense. AI, infrastructure, backend and apps." src="./light_mode.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChenBri/ChenBri/main/dark_mode.svg">
+    <img alt="Chen Brilling: Full-Stack Team Lead at Surense. AI, infrastructure, backend and apps." src="https://raw.githubusercontent.com/ChenBri/ChenBri/main/light_mode.svg">
   </picture>
 </a>
 
